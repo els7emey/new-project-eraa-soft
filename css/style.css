@@ -1,0 +1,129 @@
+
+*{
+    font-family: "Glory", sans-serif;
+}
+
+ .container{
+    max-width: 1300px !important;
+ }
+
+header h2{
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-family: "Cairo", sans-serif;
+}
+header{
+    margin-bottom: 15px;
+}
+
+header .bg{
+    width: 100px;
+    height: 6px;
+    background-color: #007BFF;
+    border-radius:60px;
+}
+
+.box-details-phone {
+    position: relative;
+    border-radius: 6px;
+    border: 1px #32323232 solid;
+    padding: 0px 10px 0px 10px;
+}
+
+.box-details-phone::before{
+    content: "sale";
+    position: absolute;
+    background-image : linear-gradient(#58464699 , #007BFF);
+    color: #fff;
+    top: 9px;
+    left: 12px;
+    padding: 7px 15px;
+    border-radius: 0px 0px 10px 0px;
+    font-size: 18px;
+}
+
+.box-details-phone h3{
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #323232;
+}
+
+.box-details-phone h4{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #32323296;
+}
+
+.box-details-phone span{
+    font-weight: 700;
+    font-size: 22px;
+    color: #28A745;
+}
+
+.box-details-phone span del{
+    font-weight: 700;
+    font-size: 18px;
+    color: #DC3545;
+}
+
+.box-details-phone .imgy-phone{
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #32323232;
+    margin: auto;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.box-text-details{
+    padding: 15px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.box-btn-cart button{
+    background-color: #007BFF;
+    color: #fff;
+    width: 220px;
+    height: 50px;
+    border-bottom-left-radius: 6px;
+    border: 1px solid #007bff;
+    outline: 1px solid #007bff;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: capitalize;
+    transition: all .5s ease;
+}
+
+.box-btn-cart button:hover{
+    color: #007BFF;
+    background-color: #fff;
+    border-bottom-left-radius: 6px;
+    border: 1px solid #007bff;
+    outline: 1px solid #007bff;
+}
+
+.box-heart{
+    width: 50px;
+    height: 50px;
+    border-bottom-right-radius: 6px;
+    border: 2px #007BFF solid;
+    color: #007BFF;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    transition: all .4s;
+}
+
+.box-btn-cart{
+    display: flex;
+    gap: 7px;
+}
